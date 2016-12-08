@@ -25,3 +25,7 @@
 
 
 ControllerBase, IController
+
+### Async vs. Task Paraller
+* network-bound or I/O-bound 
+* rather than CPU-bound
