@@ -13,4 +13,4 @@ EF approaches:
 
 |Approach|MF|CF|DbF|
 |--------|--|--|---|
-|Has Data|-|-|+|
+|Has Data|- |- |+  |
