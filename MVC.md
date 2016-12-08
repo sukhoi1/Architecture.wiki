@@ -5,7 +5,7 @@
      * Routing, routing table, ;
      * Filters (4 types): authorization, action, result, exception;
 * View: view engine, view class, (html helper method, inline code, partial view, action result);
-* request pipeline, module, handler;
+* request pipeline, http-module, http-handler;
 * State;
 
 ControllerBase, IController
