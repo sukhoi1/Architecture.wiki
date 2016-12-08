@@ -8,7 +8,8 @@
 * request pipeline, http-module (httpModule configuration section in web.config), http-handler;
 * State;
 
-Choosing between a custom handler and a custom module.
+1. Choosing between a custom handler and a custom module.
+2. A custom HTTP handler configured to serve .png and .jpg files is the best way to add a watermark;
 
 ***
 Classes/Interfaces:
