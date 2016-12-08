@@ -8,6 +8,8 @@
 * request pipeline, http-module, http-handler;
 * State;
 
+System.Web.HttpApplication
+IHttpModule
 ControllerBase, IController
 MvcHandler, IHttpHandler
 
