@@ -25,6 +25,9 @@ and the data access layer on a third machine.
 * Web Services Description Language (WSDL) describes messages abstractly and then binds them to a concrete communications stack;
 * communication stack includes network protocol, message type, and message format; and it is defined as an endpoint;
 
+### Designing a hybrid application
+...
+
 ### Planning for session management in a distributed environment
 * InProc mode - the web sessions are stored in the web server's local memory (default setting, the best performance but is not clusterable);
 * StateServer mode - in memory on a separate server, the connection string to the server, can be shared;
