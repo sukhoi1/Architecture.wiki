@@ -1,12 +1,13 @@
 ### Distributed application
-A distributed - application architecture would have the client on one machine, the business layer on another,
-and the data access layer on a third machine.
+A distributed application - a software that runs on two or more computers.
 
 Critical parameters of distributed systems:
 * Performance;
 * Scalability;
 * Availability;
 * Reliability.
+
+Example: the client on one machine, the business layer on another and the data access layer on a third machine.
 
 ### Integrating web services
 * web services - data mechanism WCF and Web.API;
