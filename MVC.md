@@ -13,7 +13,7 @@
 * System.Web.HttpApplication
 * IHttpModule
 * ControllerBase, IController
-* MvcHandler, IHttpHandler
+* MvcHandler, IHttpHandler, HttpTaskAsyncHandler
 
 Examples: session and authentication modules
 
