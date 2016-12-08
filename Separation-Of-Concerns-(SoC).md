@@ -17,9 +17,11 @@
 * Model: Model, View Model, Auto mapper, Model binder (do not confuse with DI);
 * Controller: controller factory, controller (handles incoming requests);
      * Action invoker, action, action result;
-     * Routing;
+     * Routing, routing table, ;
      * Filters;
 * View: view engine, view class;
+* Module;
+* Handler: MvcHandler, IHttpHandler;
 
 
 ControllerBase, IController
