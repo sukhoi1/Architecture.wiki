@@ -8,10 +8,12 @@
 * request pipeline, http-module, http-handler;
 * State;
 
-System.Web.HttpApplication
-IHttpModule
-ControllerBase, IController
-MvcHandler, IHttpHandler
+***
+
+* System.Web.HttpApplication
+* IHttpModule
+* ControllerBase, IController
+* MvcHandler, IHttpHandler
 
 Examples: session and authentication modules
 
