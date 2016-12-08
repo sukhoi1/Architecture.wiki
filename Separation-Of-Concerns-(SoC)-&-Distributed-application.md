@@ -32,7 +32,7 @@ and the data access layer on a third machine.
 
 ### Planning web farms
 * Web farms are groups of servers that share the load of handling web requests (are balanced by load balancer).
-
+* High availability if a server in the farm goes down, the load balancer redirects all incoming requests to other servers;
 ***
 * on-premise (in the building of the person or organization using the software);
 * off-premise (at a remote facility such as a server farm or cloud);
