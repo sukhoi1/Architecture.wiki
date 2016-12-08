@@ -30,6 +30,9 @@ and the data access layer on a third machine.
 * StateServer mode - in memory on a separate server, the connection string to the server, can be shared;
 * SQLServer - is shared across multiple servers, persistent, but adds latency.
 
+### Planning web farms
+* Web farms are groups of servers that share the load of handling web requests.
+
 ***
 * on-premise (in the building of the person or organization using the software);
 * off-premise (at a remote facility such as a server farm or cloud);
