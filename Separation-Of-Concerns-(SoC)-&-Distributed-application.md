@@ -17,10 +17,10 @@
 A distributed - application architecture would have the client on one machine, the business layer on another,
 and the data access layer on a third machine.
 
+* web services;
 * on-premise (in the building of the person or organization using the software);
 * off-premise (at a remote facility such as a server farm or cloud);
 * web farms;
-
 * load balancer
 * horizontal scaling, you scale by adding additional nodes to the system. This is a web
 farm scenario, in which a number of commodity-level systems can be added or removed as
