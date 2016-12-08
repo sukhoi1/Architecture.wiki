@@ -20,6 +20,7 @@ and the data access layer on a third machine.
 * web services - data mechanism WCF and Web.API;
 * Web.API is represented as ApiController while MVC as controller Controller;
 * For creating REST services, you should use the ApiController because it returns serialized data (XML or JSON-formatted).
+* Although ASMX has been superseded by WCF and Web API, many sites still use ASMX to provide their primary web services.
 
 ***
 * on-premise (in the building of the person or organization using the software);
