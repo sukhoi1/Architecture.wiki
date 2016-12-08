@@ -17,5 +17,6 @@
 * Model: Model, View Model, Auto mapper, Model binder (do not confuse with DI);
 * Controller: controller factory, controller (handles incoming requests), action invoker, action;
 * View: view engine, view class;
+* Routing;
 
 ControllerBase, IController
