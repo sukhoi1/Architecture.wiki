@@ -9,10 +9,6 @@ Critical parameters of distributed systems:
 
 Example: the client on one machine, the business layer on another and the data access layer on a third machine.
 
-`   | Web Services | Hybrid Application | Web farms
---- | --- | --- | --- 
-. | . | . | .
-
 ### Integrating web services
 * web services - data mechanism WCF and Web.API;
 * Web.API is represented as ApiController while MVC as controller Controller;
