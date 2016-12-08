@@ -15,7 +15,7 @@
 
 * Http:
 * Model: Model, View Model, Auto mapper, Model binder (do not confuse with DI);
-* Controller: controller factory, controller (handles incoming requests);
+* Controller: async controller, controller, controller factory (handles incoming requests);
      * Action invoker, action, action result;
      * Routing, routing table, ;
      * Filters;
