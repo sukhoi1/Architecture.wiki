@@ -12,7 +12,7 @@ Choosing between a custom handler and a custom module.
 
 ***
 Classes/Interfaces:
-* System.Web.HttpApplication
+* HttpApplication, HttpContext;
 * IHttpModule
 * ControllerBase, IController
 * MvcHandler, IHttpHandler, HttpTaskAsyncHandler
