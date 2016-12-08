@@ -1,4 +1,4 @@
-* Http:
+* Http: ASP.NET life cycle events;
 * Model: Model, View Model, Auto mapper, Model binder (do not confuse with DI);
 * Controller: async controller, controller, controller factory (handles incoming requests);
      * Action invoker, action, action result;
