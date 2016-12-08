@@ -11,4 +11,7 @@
 * Service
 * Representation
 
-Model, View Model, Auto mapper, Model binder (do not confuse with DI);
+* Http:
+* Model: Model, View Model, Auto mapper, Model binder (do not confuse with DI);
+* Controller: controller factory, controller, action invoker;
+* View: view engine, view class;
