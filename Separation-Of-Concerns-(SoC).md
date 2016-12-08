@@ -10,3 +10,5 @@
 * Business
 * Service
 * Representation
+
+Model, View Model, Auto mapper, Model binder;
