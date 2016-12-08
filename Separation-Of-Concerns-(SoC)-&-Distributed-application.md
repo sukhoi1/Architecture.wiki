@@ -18,6 +18,7 @@ A distributed - application architecture would have the client on one machine, t
 and the data access layer on a third machine.
 
 * web services - data mechanism WCF and Web.API;
+* Web.API is represented as ApiController while MVC as controller Controller;
 * on-premise (in the building of the person or organization using the software);
 * off-premise (at a remote facility such as a server farm or cloud);
 * web farms;
