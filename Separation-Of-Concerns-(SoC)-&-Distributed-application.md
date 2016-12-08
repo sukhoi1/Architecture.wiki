@@ -21,6 +21,8 @@ and the data access layer on a third machine.
 * Web.API is represented as ApiController while MVC as controller Controller;
 * For creating REST services, you should use the ApiController because it returns serialized data (XML or JSON-formatted).
 * Although ASMX has been superseded by WCF and Web API, many sites still use ASMX to provide their primary web services.
+* Web Services Description Language (WSDL) describes messages abstractly and then binds them to a concrete communications stack;
+* communication stack includes network protocol, message type, and message format; and it is defined as an endpoint;
 
 ***
 * on-premise (in the building of the person or organization using the software);
