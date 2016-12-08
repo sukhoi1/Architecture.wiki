@@ -19,8 +19,7 @@ and the data access layer on a third machine.
 
 * web services - data mechanism WCF and Web.API;
 * Web.API is represented as ApiController while MVC as controller Controller;
-* For creating REST services, you should use the
-ApiController because it returns serialized data.
+* For creating REST services, you should use the ApiController because it returns serialized data (XML or JSON-formatted).
 
 ***
 * on-premise (in the building of the person or organization using the software);
