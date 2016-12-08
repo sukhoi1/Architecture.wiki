@@ -11,7 +11,9 @@ and the data access layer on a third machine.
 * communication stack includes network protocol, message type, and message format; and it is defined as an endpoint;
 
 ### Designing a hybrid application
-...
+Two primary hybrid patterns:
+* ...
+* ...
 
 ### Planning for session management in a distributed environment
 * InProc mode - the web sessions are stored in the web server's local memory (default setting, the best performance but is not clusterable);
