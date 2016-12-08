@@ -11,6 +11,6 @@ EF approaches:
 * Code First - POCO (plain old CLR objects) + code first generatior;
 * Database First - edmx file;
 
-|--------|--|--|---|
 |Approach|MF|CF|DbF|
+|--------|--|--|---|
 |Has Data|-|-|+|
