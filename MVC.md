@@ -8,8 +8,10 @@
 * request pipeline, http-module (httpModule configuration section in web.config), http-handler;
 * State;
 
-***
+Choosing between a custom handler and a custom module.
 
+***
+Classes/Interfaces:
 * System.Web.HttpApplication
 * IHttpModule
 * ControllerBase, IController
