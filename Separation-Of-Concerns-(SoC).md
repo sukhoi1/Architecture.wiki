@@ -19,7 +19,7 @@
      * Action invoker, action, action result;
      * Routing, routing table, ;
      * Filters (4 types): authorization, action, result, exception;
-* View: view engine, view class;
+* View: view engine, view class, html helper method;
 * Module;
 * Handler: MvcHandler, IHttpHandler;
 
