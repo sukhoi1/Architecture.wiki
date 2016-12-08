@@ -13,3 +13,6 @@
 
 ***
 
+### Distributed application
+A distributed - application architecture would have the client on one machine, the business layer on another,
+and the data access layer on a third machine.
