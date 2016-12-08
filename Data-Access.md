@@ -14,3 +14,13 @@ EF approaches:
 | Approach      | MF | CF | DbF |
 | ------------- |:--:|:--:|:---:|
 | Has Data      | -  | -  | +   |
+
+EF DbContext - is an abstraction over database that manages data querying;
+
+* UnitOfWork - groups changes and persists them back to db in a single transaction; coordinates repositories in a single class;
+* Repository - an abstraction layer between DAL and BL, abstracting from data storage;
+* Generaic Repo
+* Factory
+* Abstract Factory
+
+ADO.NET: Repo, UoW, Specification, State, etc. [Exam MVC, p. 6]
