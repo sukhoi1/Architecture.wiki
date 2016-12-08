@@ -22,6 +22,7 @@
 * View: view engine, view class, (html helper method, inline code, partial view, action result);
 * Module;
 * Handler: MvcHandler, IHttpHandler;
+* State;
 
 
 ControllerBase, IController
