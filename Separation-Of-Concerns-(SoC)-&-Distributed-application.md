@@ -31,7 +31,7 @@ and the data access layer on a third machine.
 * SQLServer - is shared across multiple servers, persistent, but adds latency.
 
 ### Planning web farms
-* Web farms are groups of servers that share the load of handling web requests.
+* Web farms are groups of servers that share the load of handling web requests (are balanced by load balancer).
 
 ***
 * on-premise (in the building of the person or organization using the software);
