@@ -34,7 +34,7 @@ and the data access layer on a third machine.
 * Web farms are groups of servers that share the load of handling web requests (are balanced by load balancer).
 * High availability if a server in the farm goes down, the load balancer redirects all incoming requests to other servers;
 * improves performance by reducing the load each server handles;
-* a "sticky session";
+* a "sticky session" (load balancer feature) otherwise OutProc session;
 
 ***
 * on-premise (in the building of the person or organization using the software);
