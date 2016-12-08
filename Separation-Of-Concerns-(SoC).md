@@ -1,1 +1,3 @@
-### Separation Of Concerns (SoC)
+* Separation Of Concerns (SoC) - a development concept of splitting a program (code? solution?) into sections;
+* Loose coupling (close to SoC) - limit amount of interdependencies;
+* N-tier is an example of SoC;
