@@ -17,6 +17,7 @@
 A distributed - application architecture would have the client on one machine, the business layer on another,
 and the data access layer on a third machine.
 
+### Integrating web services
 * web services - data mechanism WCF and Web.API;
 * Web.API is represented as ApiController while MVC as controller Controller;
 * For creating REST services, you should use the ApiController because it returns serialized data (XML or JSON-formatted).
