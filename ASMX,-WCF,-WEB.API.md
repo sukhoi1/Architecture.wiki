@@ -1,2 +1,2 @@
-* proxy
-
+* proxy;
+* WCF is soap-based;
