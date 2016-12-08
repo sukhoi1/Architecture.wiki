@@ -14,6 +14,7 @@ and the data access layer on a third machine.
 Two primary hybrid patterns:
 * Client-centric pattern in which the client application determines where the application needs to make its service calls. This pattern is generally the easiest to code, but it is also most likely to fail. Any change to either server or client might require a change to the other part.
 * Service-oriented architecture (SOA) approach: includes a service bus (AppFabric);
+* the riskier nature of the communications;
 
 ### Planning for session management in a distributed environment
 * InProc mode - the web sessions are stored in the web server's local memory (default setting, the best performance but is not clusterable);
