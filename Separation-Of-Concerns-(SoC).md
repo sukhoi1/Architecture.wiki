@@ -3,3 +3,10 @@
 * N-tier is an example of SoC;
 * Layer - logical grouping code;
 * Cross-cutting concerns;
+
+### Layer
+* Domain 
+* Data Access
+* Business
+* Service
+* Representation
