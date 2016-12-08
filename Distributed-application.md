@@ -18,6 +18,9 @@ Example: the client on one machine, the business layer on another and the data a
 * communication stack includes network protocol, message type, and message format; and it is defined as an endpoint;
 
 ### Designing a hybrid application
+
+A hybrid applcation is an application that is partially deployed on-premise and off-premise;
+
 Two primary hybrid patterns:
 * Client-centric pattern in which the client application determines where the application needs to make its service calls. This pattern is generally the easiest to code, but it is also most likely to fail. Any change to either server or client might require a change to the other part.
 * Service-oriented architecture (SOA) approach: includes a service bus (AppFabric);
