@@ -18,7 +18,7 @@
 * Controller: async controller, controller, controller factory (handles incoming requests);
      * Action invoker, action, action result;
      * Routing, routing table, ;
-     * Filters;
+     * Filters (4 types): authorization, action, result, exception;
 * View: view engine, view class;
 * Module;
 * Handler: MvcHandler, IHttpHandler;
