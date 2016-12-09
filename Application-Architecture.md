@@ -5,7 +5,7 @@
 ***
 
 * data access methods
-* SoC - is an architectural principle, the process of breaking a computer program into layers (logical needs/hardware);
+* SoC - is an architectural principle, the process of breaking a computer program into layers (logical/hardware);
      * SOLID - is a set of development principles, "normalizing" code for adaptive code development;
      * SoC vs. Single Responsibility ().
      * OOP 
