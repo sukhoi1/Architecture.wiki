@@ -7,6 +7,7 @@
 5. Understanding concepts: SignalR, NServiceBus, MSMQ;
 6. UML.
 
+***
 * web services;
 * hybrid application - NServiceBus (on-off premise);
 * sessions management, web farms - load balancer).
