@@ -1,6 +1,7 @@
 [Useful-Notes](https://github.com/sukhoi1/Useful-Notes/wiki)
 
 SOLID principles should not be part of this section since related to development practices.
+
 1. REST architecture;
 2. Design Patterns;
 3. n-layer architecture, distributed systems (web services, hybrid application, sessions management, web farms), testing;
