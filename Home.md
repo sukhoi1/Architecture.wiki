@@ -6,7 +6,7 @@
 4. Understanding concepts: SignalR, NServiceBus, MSMQ;
 5. UML.
 
-**SOLID** principle should not be part of this section since related to development practices.
+**SOLID** principle should not be part of this section since it is related to development practices.
 
 ***
 * Web services;
