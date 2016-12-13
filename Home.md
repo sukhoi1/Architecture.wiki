@@ -11,3 +11,7 @@
 * web services;
 * hybrid application - NServiceBus (on-off premise);
 * sessions management, web farms - load balancer).
+
+MSMQ will resolve following common issues:
+* temporary unavailability of a service: messages are persisted on the disk and will be de-queued when the service becomes available again, so no messages are lost;
+* peak load (won't stop working under the heavy load).
