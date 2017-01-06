@@ -1,5 +1,14 @@
 [Useful-Notes](https://github.com/sukhoi1/Useful-Notes/wiki)
 
+Tmp:
+* SOA - service oriented architecture;
+* Windows azure - off-premise capabilities;
+* Service bus;
+* A hybrid solution;
+* WebSockets fact: messages passes are smaller because there is minimal header information.
+
+***
+
 1. REST architecture;
 2. Design Patterns;
 3. n-layer architecture, distributed systems (web services, hybrid application, sessions management, web farms), testing;
