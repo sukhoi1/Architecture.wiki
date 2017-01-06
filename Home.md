@@ -9,6 +9,7 @@ Tmp:
 * (? check) Using handlers can not provide REST urls, since it consumes file extension (= REST url violation);
 * Web.API - REST (+ hypertext tool);
 * Web farm, (? check) load balancer (physical) vs. module logical balancing?
+* InProc, OutProc sessions.
 
 ***
 
