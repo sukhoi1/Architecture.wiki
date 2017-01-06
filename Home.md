@@ -5,7 +5,9 @@ Tmp:
 * Windows azure - off-premise capabilities;
 * Service bus;
 * A hybrid solution;
-* WebSockets fact: messages passes are smaller because there is minimal header information.
+* WebSockets fact: messages passes are smaller because there is minimal header information;
+* (? check) Using handlers can not provide REST urls, since it consumes file extension (= REST url violation);
+* Web.API - REST (+ hypertext tool);
 
 ***
 
