@@ -8,6 +8,7 @@ Tmp:
 * WebSockets fact: messages passes are smaller because there is minimal header information;
 * (? check) Using handlers can not provide REST urls, since it consumes file extension (= REST url violation);
 * Web.API - REST (+ hypertext tool);
+* Web farm, (? check) load balancer (physical) vs. module logical balancing?
 
 ***
 
