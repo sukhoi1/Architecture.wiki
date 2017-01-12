@@ -30,9 +30,9 @@ Two primary hybrid patterns:
      * manage sequential message handling and life cycles;
 
 ### Planning for session management in a distributed environment
-* **InProc** mode - the web sessions are stored in the web server's local memory (default setting, the best performance but is not clusterable);
-* **StateServer** mode - in memory on a separate server, the connection string to the server, can be shared;
-* **SQLServer** - is shared across multiple servers, persistent, but adds latency.
+* **InProc mode** - the web sessions are stored in the web server's local memory (default setting, the best performance but is not clusterable);
+* **StateServer mode** - in memory on a separate server, the connection string to the server, can be shared;
+* **SQLServer mode** - is shared across multiple servers, persistent, but adds latency.
 
 ### Planning web farms
 * Web farms are groups of servers that share the load of handling web requests (are balanced by load balancer).
