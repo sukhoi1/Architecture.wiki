@@ -14,8 +14,8 @@ Example: the client on one machine, the business layer on another and the data a
 * Web.API is represented as ApiController while MVC as controller Controller;
 * For creating REST services, you should use the ApiController because it returns serialized data (XML or JSON-formatted).
 * Although ASMX has been superseded by WCF and Web API, many sites still use ASMX to provide their primary web services.
-* Web Services Description Language (WSDL) describes messages abstractly and then binds them to a concrete communications stack;
-* communication stack includes network protocol, message type, and message format; and it is defined as an endpoint;
+* Web Services Description Language (WSDL) describes messages abstractly and then binds them to a concrete **communications stack**;
+* **communication stack** includes network protocol, message type, and message format; and it is defined as an **endpoint**;
 
 ### Designing a hybrid application
 **A hybrid applcation** is an application that is partially deployed on-premise and partly off-premise.
