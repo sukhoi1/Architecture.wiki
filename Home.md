@@ -16,7 +16,7 @@ Tmp:
 1. REST architecture;
 2. Design Patterns;
 3. n-layer architecture, distributed systems (web services, hybrid application, sessions management, web farms), testing;
-4. Understanding concepts: SignalR, NServiceBus, MSMQ;
+4. Understanding concepts: SignalR, **NServiceBus, MSMQ**;
 5. UML.
 
 **SOLID** principle should not be part of this section since it is related to development practices and too large.
