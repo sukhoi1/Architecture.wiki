@@ -30,7 +30,7 @@ Two primary hybrid patterns:
      * manage sequential message handling and life cycles;
 
 ### Planning for session management in a distributed environment
-* **InProc mode** - **default**, the web sessions are stored in the web server's local memory (default setting, the best performance but is not clusterable. **Сlusterable** = can be shared across multiple servers);
+* **InProc mode (default)** - the web sessions are stored in the web server's local memory (default setting, the best performance but is not clusterable. **Сlusterable** = can be shared across multiple servers);
 * **StateServer mode** - session is still stored memory, but in a separate process (potentially running on a separate server), connection string required to configure the state server;
 * **SQLServer mode** - is shared across multiple servers, persisted in SQL server, but adds latency;
 * **Off** - disable session for the entire application;
