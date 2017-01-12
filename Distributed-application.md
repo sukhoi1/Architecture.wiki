@@ -30,9 +30,11 @@ Two primary hybrid patterns:
      * manage sequential message handling and life cycles;
 
 ### Planning for session management in a distributed environment
-* **InProc mode** - the web sessions are stored in the web server's local memory (default setting, the best performance but is not clusterable);
-* **StateServer mode** - in memory on a separate server, the connection string to the server, can be shared;
-* **SQLServer mode** - is shared across multiple servers, persistent, but adds latency.
+* **InProc mode** - **default**, the web sessions are stored in the web server's local memory (default setting, the best performance but is not clusterable);
+* **Off** - disable session for the entire application;
+* **StateServer mode** - session is still stored memory, but in a separate process (potentially running on a separate server);
+* **SQLServer mode** - is shared across multiple servers, persisted in SQL server, but adds latency;
+* Other: Custom (MVC 5 Freeman, CH10), OutProc enables load balancer to send connections to a new server (MVC Exam CH1.2).
 
 ### Planning web farms
 * Web farms are groups of servers that share the load of handling web requests (are balanced by load balancer).
